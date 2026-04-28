@@ -36,7 +36,7 @@ class Home extends StatelessWidget{
         // )),
         // child: Icon(Icons.android, size: 84, color: Colors.green),
         //    child: Image.network('https://images.pexels.com/photos/343457/pexels-photo-343457.jpeg', height: 300, width: 300, fit: BoxFit.scaleDown,),
-        child: Image.asset("images/light.jpg", width: 300, height: 200, fit: BoxFit.scaleDown),
+        child: Image.asset("images/light.jpg", width: 400, height: 200, fit: BoxFit.scaleDown),
       ),
     );
   }
