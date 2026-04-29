@@ -44,7 +44,7 @@ class Home extends StatelessWidget {
                 content: Text("Are you sure you want to send the money"),
                 actions: [
 
-                ],
+                ],git
               );
             });
           }, icon: Icon(Icons.add))
